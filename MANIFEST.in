@@ -1,0 +1,9 @@
+include README.md
+include CHANGELOG.md
+include LICENSE
+
+recursive-include coordgeo *.py
+recursive-include coordgeo *.txt
+
+global-exclude __pycache__
+global-exclude *.pyc

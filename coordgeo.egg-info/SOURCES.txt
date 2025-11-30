@@ -1,0 +1,10 @@
+CHANGELOG.md
+LICENSE
+MANIFEST.in
+README.md
+setup.py
+coordgeo.egg-info/PKG-INFO
+coordgeo.egg-info/SOURCES.txt
+coordgeo.egg-info/dependency_links.txt
+coordgeo.egg-info/requires.txt
+coordgeo.egg-info/top_level.txt
